@@ -73,3 +73,21 @@ HOSTCELL_CHROMIUM=/usr/bin/google-chrome node scripts/verify-suite-shell.cjs
 
 Comprueba cinco tamaños de ventana, barras fijas al desplazar, espacio para el
 contenido, controles del pie, idiomas, pausa de animación y cuatro PWA sin conexión.
+
+## Márgenes laterales
+
+Las once apps y la copia integrada de YSI usan `.hc-app-content` en el contenedor
+principal. El patrón se tomó de FlowJo SweetSpot Web: 20 px interiores y un marco
+centrado de hasta 1480 px. La cabecera y el pie comparten la misma alineación.
+Los límites de ancho locales de las calculadoras y de las pantallas de carga
+ya no añaden márgenes distintos.
+
+Los valores comunes son `--hc-content-gutter` y `--hc-content-max-width` en
+`Clonalyzer-2/assets/brand/shell.css`. Para comprobar los márgenes con Playwright:
+
+```sh
+HOSTCELL_CHROMIUM=/usr/bin/google-chrome node scripts/verify-suite-margins.cjs
+```
+
+La comprobación compara cada app con FlowJo en siete anchos, de 320 a 2560 px,
+e incluye las pantallas de carga y resultados de Clonalyzer y YSI.
