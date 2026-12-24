@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it."
+title: "HostCell Lab Suite: browser tools for upstream bioprocessing"
+type: software
+authors:
+  - family-names: "Balderas Ramírez"
+    given-names: "Emiliano"
+repository-code: "https://github.com/ebalderasr/HostCell"

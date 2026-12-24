@@ -6,8 +6,25 @@
   <title>YSI Processor Live</title>
   <meta name="description" content="Browser-based YSI 2950 BioSample processor for replicate QC, means, standard deviation, and export-ready results.">
   <link rel="stylesheet" href="assets/styles.css">
-</head>
-<body>
+<link rel="stylesheet" href="assets/brand/hostcell.css"><link rel="stylesheet" href="assets/brand/compat.css"><link rel="stylesheet" href="assets/brand/signature.css"><link rel="stylesheet" href="assets/ysi-footer.css"></head>
+<body class="hc-legacy">
+<!-- hostcell:header -->
+  <header class="hc-header">
+    <div class="hc-header-brand">
+      <div class="hc-logo" aria-hidden="true">
+        <img src="assets/brand/ysi-mark.svg" alt="" width="32" height="32" />
+      </div>
+      <div>
+        <h1>YSI Processor</h1>
+        <p class="brand-subtitle">Replicate QC<span> for YSI 2950 BioSample exports</span></p>
+      </div>
+    </div>
+    <div class="hc-header-right">
+      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-about">What is YSI Processor?</button>
+      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-how">How it works</button>
+    </div>
+  </header>
+<!-- /hostcell:header -->
   <div class="page-shell">
     <header class="hero">
       <div class="hero-copy">
@@ -188,5 +205,47 @@
     </main>
   </div>
   <script src="assets/app.js"></script>
-</body>
+<!-- hostcell:footer -->
+  <footer class="sig">
+    <div class="sig-inner">
+      <div class="sig-main">
+        <div>
+          <p class="sig-person">Emiliano Balderas Ramírez</p>
+          <p class="sig-role">Bioengineer · PhD candidate<br>Instituto de Biotecnología, UNAM</p>
+          <ul class="sig-social">
+            <li><a href="https://ebalderasr.github.io/ebalderasr/" target="_blank" rel="noopener noreferrer">Portfolio</a></li>
+            <li><a href="https://github.com/ebalderasr" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/emilianobalderas/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div class="sig-stage"><div class="sig-plots" data-sig-plots role="img" aria-label="Illustration: culture curves turn into rates, then into integrals and yields"></div><button type="button" class="sig-toggle" data-sig-toggle aria-label="Pause animation"></button></div>
+      </div>
+      <nav class="sig-links" aria-label="Related software and project links">
+        <ul>
+          <li><a href="https://hostcell.app/" target="_blank" rel="noopener noreferrer">HostCell Lab Suite</a></li>
+          <li><a href="https://ebalderasr.github.io/Clonalyzer-2/" target="_blank" rel="noopener noreferrer">Clonalyzer</a></li>
+          <li><a href="https://ebalderasr.github.io/flowjo-sweetspot-web/" target="_blank" rel="noopener noreferrer">FlowJo Sweetspot</a></li>
+          <li><a href="https://ebalderasr.github.io/PulseGrowth/" target="_blank" rel="noopener noreferrer">PulseGrowth</a></li>
+          <li><a href="https://ebalderasr.github.io/CellSplit/" target="_blank" rel="noopener noreferrer">CellSplit</a></li>
+          <li><a href="https://ebalderasr.github.io/BioReact-Lite/" target="_blank" rel="noopener noreferrer">BioReact Lite</a></li>
+        </ul>
+        <ul>
+          <li>YSI Processor</li>
+          <li><a href="https://github.com/ebalderasr/ysi-processor" target="_blank" rel="noopener noreferrer">Source code</a></li>
+          <li><a href="https://github.com/ebalderasr/ysi-processor/issues" target="_blank" rel="noopener noreferrer">Report an issue</a></li>
+          <li><a href="https://github.com/ebalderasr/ysi-processor/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a></li>
+          <li class="sig-cite"><button type="button" aria-expanded="false" aria-controls="sig-citation" data-sig-cite>Cite</button></li>
+        </ul>
+      </nav>
+      <div id="sig-citation" class="sig-citation" hidden>
+        <p>Balderas Ramírez, E. <em>YSI Processor: replicate quality control and statistics for YSI 2950 BioSample exports</em> [Computer software]. https://github.com/ebalderasr/ysi-processor</p>
+        <button type="button" data-sig-copy>Copy</button>
+        <a href="CITATION.cff" download>CITATION.cff</a>
+      </div>
+    </div>
+  </footer>
+<!-- /hostcell:footer -->
+<dialog id="hc-about" class="md-modal intro-modal" aria-labelledby="hc-about-title"><div class="md-modal-header"><h2 id="hc-about-title">YSI Processor</h2><button type="button" class="icon-btn" data-hc-close aria-label="Close">×</button></div><div class="md-modal-body"><p>Review YSI BioSample replicates and export cleaned results.</p></div><div class="md-modal-footer"><button type="button" class="btn-md-outlined" data-hc-close>Close</button></div></dialog>
+<dialog id="hc-how" class="md-modal intro-modal" aria-labelledby="hc-how-title"><div class="md-modal-header"><h2 id="hc-how-title">Cómo funciona</h2><button type="button" class="icon-btn" data-hc-close aria-label="Close">×</button></div><div class="md-modal-body"><p>Upload BioSample CSV files, set QC thresholds, inspect flagged replicates and export tables.</p></div><div class="md-modal-footer"><button type="button" class="btn-md-outlined" data-hc-close>Close</button></div></dialog>
+<script src="assets/brand/hostcell.js"></script><script src="assets/ysi-footer.js"></script><script src="assets/brand/signature.js"></script></body>
 </html>
