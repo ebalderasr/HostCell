@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "cellsplit",
+    "name": "CellSplit",
+    "concept": "Dos células hijas; geometría hexagonal tomada de CellBlock.",
+    "status": "draft",
+    "svg": "cellsplit-mark.svg"
+  },
+  {
+    "slug": "pulsegrowth",
+    "name": "PulseGrowth",
+    "concept": "Una P abierta y una curva de crecimiento entre dos muestras.",
+    "status": "draft",
+    "svg": "pulsegrowth-mark.svg"
+  },
+  {
+    "slug": "molarprep",
+    "name": "MolarPrep",
+    "concept": "Una M abierta que contiene un matraz con nivel de líquido.",
+    "status": "draft",
+    "svg": "molarprep-mark.svg"
+  },
+  {
+    "slug": "diluteit",
+    "name": "DiluteIt",
+    "concept": "Una D abierta y tres niveles decrecientes de concentración.",
+    "status": "draft",
+    "svg": "diluteit-mark.svg"
+  },
+  {
+    "slug": "flowjo-sweetspot",
+    "name": "FlowJo SweetSpot",
+    "concept": "Una F abierta junto a un pico que representa la selección de señal.",
+    "status": "draft",
+    "svg": "flowjo-sweetspot-mark.svg"
+  },
+  {
+    "slug": "kinetic-drive",
+    "name": "Kinetic Drive",
+    "concept": "Una K abierta y una pendiente ascendente para las tasas cinéticas.",
+    "status": "draft",
+    "svg": "kinetic-drive-mark.svg"
+  },
+  {
+    "slug": "microbial-kinetics",
+    "name": "Microbial Kinetics Lab",
+    "concept": "Una célula hexagonal abierta con una curva de saturación para el crecimiento microbiano.",
+    "status": "draft",
+    "svg": "microbial-kinetics-mark.svg"
+  },
+  {
+    "slug": "bioreact-lite",
+    "name": "BioReact Lite",
+    "concept": "Una B abierta y una trayectoria que alcanza el estado estacionario.",
+    "status": "draft",
+    "svg": "bioreact-lite-mark.svg"
+  },
+  {
+    "slug": "empowerquant",
+    "name": "EmpowerQuant",
+    "concept": "Una E abierta con un pico cromatográfico.",
+    "status": "draft",
+    "svg": "empowerquant-mark.svg"
+  },
+  {
+    "slug": "clonalyzer",
+    "name": "Clonalyzer 2",
+    "concept": "C abierta con dos curvas de crecimiento. Se conserva el dibujo existente como control de consistencia.",
+    "status": "existing",
+    "svg": "clonalyzer-mark.svg"
+  }
+]

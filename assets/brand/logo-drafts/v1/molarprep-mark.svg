@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <title>MolarPrep</title>
+  <desc>Una M abierta que contiene un matraz con nivel de líquido.</desc>
+  <g stroke="#1a73e8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 110V18L64 62 108 18V110" stroke-width="9"/>
+    <path d="M56 76v12L44 108h40L72 88V76 M56 76h16 M50 98h28" stroke-width="5.5"/>
+  </g>
+</svg>
