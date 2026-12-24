@@ -818,11 +818,11 @@ function renderQuickResults(summary, config) {
 
     const nCell = kept < total ? `${kept}/<span style="opacity:.6">${total}</span>` : String(total);
     const meanSd = Number.isFinite(cleanMean)
-      ? `${cleanMean.toFixed(4)}<span class="sd-sep">\u00b1</span>${Number.isFinite(cleanStd) ? cleanStd.toFixed(4) : "\u2014"}`
-      : "\u2014";
+      ? `${cleanMean.toFixed(4)}<span class="sd-sep">\u00b1</span>${Number.isFinite(cleanStd) ? cleanStd.toFixed(4) : "N/A"}`
+      : "N/A";
     const cvCell = Number.isFinite(cleanCV)
       ? `<span class="${cleanCV > threshold ? "cv-high" : "cv-ok"}">${cleanCV.toFixed(2)}</span>`
-      : "\u2014";
+      : "N/A";
 
     const cls = rowStatusClass(row);
     const cells = [

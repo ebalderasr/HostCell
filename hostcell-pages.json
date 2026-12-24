@@ -7,10 +7,10 @@
     "mark": "",
     "logo_html": "<span class=\"hc-logo-glyph\">HC</span>",
     "animation": "pending",
-    "license": "",
+    "license": "LICENSE",
     "page": "index.html",
-    "header_extra": "<a class=\"btn-md-text-sm\" href=\"index.html\">Herramientas</a><a class=\"btn-md-text-sm\" href=\"about.html\">Acerca de</a>",
-    "what": "Qué es HostCell",
+    "header_extra": "<a class=\"btn-md-text-sm\" href=\"index.html\">Suite</a><a class=\"btn-md-text-sm\" href=\"about.html\">Autor</a>",
+    "what": "Acerca de",
     "how": "Cómo funciona"
   },
   {
@@ -21,10 +21,10 @@
     "mark": "",
     "logo_html": "<span class=\"hc-logo-glyph\">HC</span>",
     "animation": "pending",
-    "license": "",
+    "license": "LICENSE",
     "page": "about.html",
-    "header_extra": "<a class=\"btn-md-text-sm\" href=\"index.html\">Herramientas</a><a class=\"btn-md-text-sm\" href=\"about.html\">Acerca de</a>",
-    "what": "Qué es HostCell",
+    "header_extra": "<a class=\"btn-md-text-sm\" href=\"index.html\">Suite</a><a class=\"btn-md-text-sm\" href=\"about.html\">Autor</a>",
+    "what": "Acerca de",
     "how": "Cómo funciona"
   },
   {
@@ -34,10 +34,10 @@
     "citation": "HostCell Lab Suite: browser tools for upstream bioprocessing",
     "mark": "../assets/brand/logos/bioreact-lite-mark.svg",
     "animation": "pending",
-    "license": "",
+    "license": "LICENSE",
     "page": "tools/bioreact-lite.html",
-    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Herramientas</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Acerca de</a>",
-    "what": "Qué es HostCell",
+    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Suite</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Autor</a>",
+    "what": "Acerca de",
     "how": "Cómo funciona"
   },
   {
@@ -47,10 +47,10 @@
     "citation": "HostCell Lab Suite: browser tools for upstream bioprocessing",
     "mark": "../assets/brand/logos/cellsplit-mark.svg",
     "animation": "pending",
-    "license": "",
+    "license": "LICENSE",
     "page": "tools/cellsplit.html",
-    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Herramientas</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Acerca de</a>",
-    "what": "Qué es HostCell",
+    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Suite</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Autor</a>",
+    "what": "Acerca de",
     "how": "Cómo funciona"
   },
   {
@@ -60,10 +60,10 @@
     "citation": "HostCell Lab Suite: browser tools for upstream bioprocessing",
     "mark": "../assets/brand/logos/clonalyzer-mark.svg",
     "animation": "pending",
-    "license": "",
+    "license": "LICENSE",
     "page": "tools/clonalyzer.html",
-    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Herramientas</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Acerca de</a>",
-    "what": "Qué es HostCell",
+    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Suite</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Autor</a>",
+    "what": "Acerca de",
     "how": "Cómo funciona"
   },
   {
@@ -73,10 +73,10 @@
     "citation": "HostCell Lab Suite: browser tools for upstream bioprocessing",
     "mark": "../assets/brand/logos/diluteit-mark.svg",
     "animation": "pending",
-    "license": "",
+    "license": "LICENSE",
     "page": "tools/diluteit.html",
-    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Herramientas</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Acerca de</a>",
-    "what": "Qué es HostCell",
+    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Suite</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Autor</a>",
+    "what": "Acerca de",
     "how": "Cómo funciona"
   },
   {
@@ -86,10 +86,10 @@
     "citation": "HostCell Lab Suite: browser tools for upstream bioprocessing",
     "mark": "../assets/brand/logos/empowerquant-mark.svg",
     "animation": "pending",
-    "license": "",
+    "license": "LICENSE",
     "page": "tools/empower-cleaner.html",
-    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Herramientas</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Acerca de</a>",
-    "what": "Qué es HostCell",
+    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Suite</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Autor</a>",
+    "what": "Acerca de",
     "how": "Cómo funciona"
   },
   {
@@ -99,10 +99,10 @@
     "citation": "HostCell Lab Suite: browser tools for upstream bioprocessing",
     "mark": "../assets/brand/logos/flowjo-sweetspot-mark.svg",
     "animation": "pending",
-    "license": "",
+    "license": "LICENSE",
     "page": "tools/flowjo-sweetspot.html",
-    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Herramientas</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Acerca de</a>",
-    "what": "Qué es HostCell",
+    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Suite</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Autor</a>",
+    "what": "Acerca de",
     "how": "Cómo funciona"
   },
   {
@@ -112,10 +112,10 @@
     "citation": "HostCell Lab Suite: browser tools for upstream bioprocessing",
     "mark": "../assets/brand/logos/kinetic-drive-mark.svg",
     "animation": "pending",
-    "license": "",
+    "license": "LICENSE",
     "page": "tools/kinetic-drive.html",
-    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Herramientas</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Acerca de</a>",
-    "what": "Qué es HostCell",
+    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Suite</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Autor</a>",
+    "what": "Acerca de",
     "how": "Cómo funciona"
   },
   {
@@ -125,10 +125,10 @@
     "citation": "HostCell Lab Suite: browser tools for upstream bioprocessing",
     "mark": "../assets/brand/logos/microbial-kinetics-mark.svg",
     "animation": "pending",
-    "license": "",
+    "license": "LICENSE",
     "page": "tools/microbial-kinetics-lab.html",
-    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Herramientas</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Acerca de</a>",
-    "what": "Qué es HostCell",
+    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Suite</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Autor</a>",
+    "what": "Acerca de",
     "how": "Cómo funciona"
   },
   {
@@ -138,10 +138,10 @@
     "citation": "HostCell Lab Suite: browser tools for upstream bioprocessing",
     "mark": "../assets/brand/logos/molarprep-mark.svg",
     "animation": "pending",
-    "license": "",
+    "license": "LICENSE",
     "page": "tools/molarprep.html",
-    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Herramientas</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Acerca de</a>",
-    "what": "Qué es HostCell",
+    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Suite</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Autor</a>",
+    "what": "Acerca de",
     "how": "Cómo funciona"
   },
   {
@@ -151,10 +151,10 @@
     "citation": "HostCell Lab Suite: browser tools for upstream bioprocessing",
     "mark": "../assets/brand/logos/pulsegrowth-mark.svg",
     "animation": "pending",
-    "license": "",
+    "license": "LICENSE",
     "page": "tools/pulsegrowth.html",
-    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Herramientas</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Acerca de</a>",
-    "what": "Qué es HostCell",
+    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Suite</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Autor</a>",
+    "what": "Acerca de",
     "how": "Cómo funciona"
   },
   {
@@ -164,10 +164,10 @@
     "citation": "HostCell Lab Suite: browser tools for upstream bioprocessing",
     "mark": "../assets/brand/logos/ysi-mark.svg",
     "animation": "pending",
-    "license": "",
+    "license": "LICENSE",
     "page": "tools/ysi-processor.html",
-    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Herramientas</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Acerca de</a>",
-    "what": "Qué es HostCell",
+    "header_extra": "<a class=\"btn-md-text-sm\" href=\"../index.html\">Suite</a><a class=\"btn-md-text-sm\" href=\"../about.html\">Autor</a>",
+    "what": "Acerca de",
     "how": "Cómo funciona"
   }
 ]

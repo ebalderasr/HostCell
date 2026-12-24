@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PulseGrowth — Cinética de Crecimiento y Tasas Metabólicas para Cultivo Celular | Host Cell Lab Suite</title>
+  <title>PulseGrowth: Cinética de Crecimiento y Tasas Metabólicas para Cultivo Celular | Host Cell Lab Suite</title>
   <meta name="description" content="PulseGrowth convierte dos puntos de muestreo en métricas cinéticas completas: μ, tiempo de duplicación, IVCD, qGlc, qGln y volumen de corrección de alimentación. Tres módulos para el monitoreo diario de cultivos CHO." />
   <link rel="canonical" href="https://hostcell.app/tools/pulsegrowth.html" />
 
@@ -561,6 +561,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/brand/logos/pulsegrowth-favicon-32.png">
 <link rel="icon" type="image/svg+xml" sizes="any" href="../assets/brand/logos/pulsegrowth-mark.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/brand/logos/pulsegrowth-icon-180.png">
+<link rel="stylesheet" href="../assets/brand/shell.css">
 </head>
 <body class="hc-portal">
 
@@ -577,9 +578,10 @@
       </div>
     </div>
     <div class="hc-header-right">
-      <a class="btn-md-text-sm" href="../index.html">Herramientas</a><a class="btn-md-text-sm" href="../about.html">Acerca de</a>
-      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-about">Qué es HostCell</button>
-      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-how">Cómo funciona</button>
+      <div class="hc-header-controls">      <a class="btn-md-text-sm" href="../index.html">Suite</a><a class="btn-md-text-sm" href="../about.html">Autor</a>
+</div>
+      <div class="hc-header-help"><button type="button" class="btn-md-text-sm" data-hc-dialog="hc-about">Acerca de</button>
+      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-how">Cómo funciona</button></div>
     </div>
   </header>
 <!-- /hostcell:header -->
@@ -717,7 +719,7 @@
               </div>
               <div class="pg-io__item pg-io__item--key">
                 <div class="pg-io__dot"></div>
-                <span class="pg-io__text">IVCD — se transfiere a Módulo 2</span>
+                <span class="pg-io__text">IVCD: se transfiere a Módulo 2</span>
                 <span class="pg-io__sym">IVCD</span>
               </div>
             </div>
@@ -775,7 +777,7 @@
             </div>
 
             <div class="eq-block__item">
-              <div class="eq-block__title">IVCD — Densidad Celular Viable Integral</div>
+              <div class="eq-block__title">IVCD: Densidad Celular Viable Integral</div>
               <div class="eq" aria-label="IVCD igual a la fracción de X1 menos X0 entre ln de X1 sobre X0, por delta-t">
                 <span class="eq-res" style="color:var(--md-tertiary)">IVCD</span>
                 <span class="eq-op">=</span>
@@ -799,7 +801,7 @@
                 <span class="eq-unit">×10⁶ cél·h/mL</span>
               </div>
               <div class="eq-note">
-                Esta expresión es la <strong>integral analítica exacta</strong> de X(t) entre t₀ y t₁ bajo crecimiento exponencial — equivalente a la <em>media logarítmica</em> de X₀ y X₁ multiplicada por Δt.
+                Esta expresión es la <strong>integral analítica exacta</strong> de X(t) entre t₀ y t₁ bajo crecimiento exponencial: equivalente a la <em>media logarítmica</em> de X₀ y X₁ multiplicada por Δt.
               </div>
             </div>
 
@@ -814,8 +816,7 @@
           La integral exacta de la curva exponencial entre dos puntos es
           <strong>∫ X₀ · e<sup>μt</sup> dt = (X₁ − X₀) / ln(X₁/X₀) · Δt</strong>,
           que es la media logarítmica × Δt. La aproximación trapezoidal
-          ( (X₀ + X₁)/2 · Δt ) sobreestima el área real cuando el crecimiento es exponencial —
-          error que se acumula si se suman muchos intervalos. PulseGrowth usa la integral exacta
+          ( (X₀ + X₁)/2 · Δt ) sobreestima el área real cuando el crecimiento es exponencial: error que se acumula si se suman muchos intervalos. PulseGrowth usa la integral exacta
           en cada intervalo de dos puntos.
         </div>
         <div class="ivcd-derive__right">
@@ -826,7 +827,7 @@
             <div style="border-bottom:1.5px solid var(--md-outline-variant); padding-bottom:0.2rem; margin-bottom:0.4rem; font-size:0.75rem; color:#FF6B6B;">
               ─────── × Δt&ensp;≠ exacto
             </div>
-            <div style="font-family:'Georgia',serif; font-style:italic; font-size:0.75rem; color:var(--md-on-surface-variant);">(trapezoidal — sobreestima)</div>
+            <div style="font-family:'Georgia',serif; font-style:italic; font-size:0.75rem; color:var(--md-on-surface-variant);">(trapezoidal: sobreestima)</div>
           </div>
         </div>
       </div>
@@ -1073,7 +1074,7 @@
               <line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
             </svg>
             <div class="callout__body">
-              <strong>Estimador operativo:</strong> este módulo asume que C<sub>obj</sub> &gt; C<sub>actual</sub> (adición) y que C<sub>stock</sub> &gt; C<sub>obj</sub>. No modela la dinámica de consumo posterior a la adición — use los módulos 1 y 2 para eso.
+              <strong>Estimador operativo:</strong> este módulo asume que C<sub>obj</sub> &gt; C<sub>actual</sub> (adición) y que C<sub>stock</sub> &gt; C<sub>obj</sub>. No modela la dinámica de consumo posterior a la adición: use los módulos 1 y 2 para eso.
             </div>
           </div>
 
@@ -1129,7 +1130,7 @@
   <footer class="sig">
     <div class="sig-inner">
       <div class="sig-main">
-        <div>
+        <div class="sig-author">
           <p class="sig-person">Emiliano Balderas Ramírez</p>
           <p class="sig-role">Bioengineer · PhD candidate<br>Instituto de Biotecnología, UNAM</p>
           <ul class="sig-social">
@@ -1140,21 +1141,23 @@
         </div>
         <div class="sig-stage" data-sig-pending aria-hidden="true"></div>
       </div>
-      <nav class="sig-links" aria-label="Related software and project links">
-        <ul>
-          <li><a href="https://hostcell.app/" target="_blank" rel="noopener noreferrer">HostCell Lab Suite</a></li>
+      <nav class="sig-links" aria-label="Suite and project links">
+        <div class="sig-suite">
+          <a href="https://hostcell.app/" target="_blank" rel="noopener noreferrer"><span class="sig-suite-full">HostCell Lab Suite</span><span class="sig-suite-short">HostCell</span></a>
+          <details class="sig-apps" data-hc-apps><summary>Apps</summary><ul>
           <li><a href="https://ebalderasr.github.io/Clonalyzer-2/" target="_blank" rel="noopener noreferrer">Clonalyzer</a></li>
           <li><a href="https://ebalderasr.github.io/ysi-processor/" target="_blank" rel="noopener noreferrer">YSI Processor</a></li>
           <li><a href="https://ebalderasr.github.io/flowjo-sweetspot-web/" target="_blank" rel="noopener noreferrer">FlowJo Sweetspot</a></li>
           <li><a href="https://ebalderasr.github.io/PulseGrowth/" target="_blank" rel="noopener noreferrer">PulseGrowth</a></li>
           <li><a href="https://ebalderasr.github.io/CellSplit/" target="_blank" rel="noopener noreferrer">CellSplit</a></li>
           <li><a href="https://ebalderasr.github.io/BioReact-Lite/" target="_blank" rel="noopener noreferrer">BioReact Lite</a></li>
-        </ul>
-        <ul>
-          <li>PulseGrowth</li>
-          <li><a href="https://github.com/ebalderasr/HostCell" target="_blank" rel="noopener noreferrer">Source code</a></li>
-          <li><a href="https://github.com/ebalderasr/HostCell/issues" target="_blank" rel="noopener noreferrer">Report an issue</a></li>
-
+          </ul></details>
+        </div>
+        <ul class="sig-project">
+          <li class="sig-language"></li>
+          <li><a href="https://github.com/ebalderasr/HostCell" target="_blank" rel="noopener noreferrer" aria-label="Source code">Code</a></li>
+          <li><a href="https://github.com/ebalderasr/HostCell/issues" target="_blank" rel="noopener noreferrer" aria-label="Report an issue">Issues</a></li>
+          <li><a href="https://github.com/ebalderasr/HostCell/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT</a></li>
           <li class="sig-cite"><button type="button" aria-expanded="false" aria-controls="sig-citation" data-sig-cite>Cite</button></li>
         </ul>
       </nav>

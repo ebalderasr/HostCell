@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Empower-Cleaner — De reportes PDF de Waters Empower a CSV limpio | Host Cell Lab Suite</title>
+  <title>Empower-Cleaner: De reportes PDF de Waters Empower a CSV limpio | Host Cell Lab Suite</title>
   <meta name="description" content="Empower-Cleaner extrae concentraciones desde reportes PDF de Waters Empower HPLC, reconstruye la tabla de muestras y exporta un CSV limpio y ordenado para análisis downstream." />
   <link rel="canonical" href="https://hostcell.app/tools/empower-cleaner.html" />
 
@@ -479,6 +479,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/brand/logos/empowerquant-favicon-32.png">
 <link rel="icon" type="image/svg+xml" sizes="any" href="../assets/brand/logos/empowerquant-mark.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/brand/logos/empowerquant-icon-180.png">
+<link rel="stylesheet" href="../assets/brand/shell.css">
 </head>
 <body class="hc-portal">
   <!-- hostcell:header -->
@@ -493,9 +494,10 @@
       </div>
     </div>
     <div class="hc-header-right">
-      <a class="btn-md-text-sm" href="../index.html">Herramientas</a><a class="btn-md-text-sm" href="../about.html">Acerca de</a>
-      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-about">Qué es HostCell</button>
-      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-how">Cómo funciona</button>
+      <div class="hc-header-controls">      <a class="btn-md-text-sm" href="../index.html">Suite</a><a class="btn-md-text-sm" href="../about.html">Autor</a>
+</div>
+      <div class="hc-header-help"><button type="button" class="btn-md-text-sm" data-hc-dialog="hc-about">Acerca de</button>
+      <button type="button" class="btn-md-text-sm" data-hc-dialog="hc-how">Cómo funciona</button></div>
     </div>
   </header>
 <!-- /hostcell:header -->
@@ -775,7 +777,7 @@
   <footer class="sig">
     <div class="sig-inner">
       <div class="sig-main">
-        <div>
+        <div class="sig-author">
           <p class="sig-person">Emiliano Balderas Ramírez</p>
           <p class="sig-role">Bioengineer · PhD candidate<br>Instituto de Biotecnología, UNAM</p>
           <ul class="sig-social">
@@ -786,21 +788,23 @@
         </div>
         <div class="sig-stage" data-sig-pending aria-hidden="true"></div>
       </div>
-      <nav class="sig-links" aria-label="Related software and project links">
-        <ul>
-          <li><a href="https://hostcell.app/" target="_blank" rel="noopener noreferrer">HostCell Lab Suite</a></li>
+      <nav class="sig-links" aria-label="Suite and project links">
+        <div class="sig-suite">
+          <a href="https://hostcell.app/" target="_blank" rel="noopener noreferrer"><span class="sig-suite-full">HostCell Lab Suite</span><span class="sig-suite-short">HostCell</span></a>
+          <details class="sig-apps" data-hc-apps><summary>Apps</summary><ul>
           <li><a href="https://ebalderasr.github.io/Clonalyzer-2/" target="_blank" rel="noopener noreferrer">Clonalyzer</a></li>
           <li><a href="https://ebalderasr.github.io/ysi-processor/" target="_blank" rel="noopener noreferrer">YSI Processor</a></li>
           <li><a href="https://ebalderasr.github.io/flowjo-sweetspot-web/" target="_blank" rel="noopener noreferrer">FlowJo Sweetspot</a></li>
           <li><a href="https://ebalderasr.github.io/PulseGrowth/" target="_blank" rel="noopener noreferrer">PulseGrowth</a></li>
           <li><a href="https://ebalderasr.github.io/CellSplit/" target="_blank" rel="noopener noreferrer">CellSplit</a></li>
           <li><a href="https://ebalderasr.github.io/BioReact-Lite/" target="_blank" rel="noopener noreferrer">BioReact Lite</a></li>
-        </ul>
-        <ul>
-          <li>Empower-Cleaner</li>
-          <li><a href="https://github.com/ebalderasr/HostCell" target="_blank" rel="noopener noreferrer">Source code</a></li>
-          <li><a href="https://github.com/ebalderasr/HostCell/issues" target="_blank" rel="noopener noreferrer">Report an issue</a></li>
-
+          </ul></details>
+        </div>
+        <ul class="sig-project">
+          <li class="sig-language"></li>
+          <li><a href="https://github.com/ebalderasr/HostCell" target="_blank" rel="noopener noreferrer" aria-label="Source code">Code</a></li>
+          <li><a href="https://github.com/ebalderasr/HostCell/issues" target="_blank" rel="noopener noreferrer" aria-label="Report an issue">Issues</a></li>
+          <li><a href="https://github.com/ebalderasr/HostCell/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT</a></li>
           <li class="sig-cite"><button type="button" aria-expanded="false" aria-controls="sig-citation" data-sig-cite>Cite</button></li>
         </ul>
       </nav>

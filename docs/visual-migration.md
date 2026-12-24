@@ -8,14 +8,13 @@ CellBlock y Clonalyzer se conservan.
 
 `compat.css` adapta los tokens de las pantallas anteriores y conserva sus controles,
 identificadores y cálculos. Las PWA incluyen los recursos nuevos en una caché versionada.
-Los proyectos sin licencia no muestran un enlace a una licencia inventada.
+Todos los repositorios de la suite tienen licencia MIT y un enlace visible en el pie.
 BioReact Lite usa su versión actual de navegador; se conservan el simulador y
 los controles incorporados en los cambios recientes de GitHub.
 
 Las animaciones nuevas quedan pendientes mediante `animation: "pending"`; no se
 monta un gráfico ni aparece un botón de pausa vacío. YSI conserva su animación
-existente, también en la copia integrada. El repositorio original de YSI y CellBlock
-no se modifican. La revisión y personalización de cada programa se hará por separado.
+existente, también en la copia integrada. YSI comparte ahora las barras fijas sin cambiar su animación. CellBlock no se modifica. La revisión y personalización de cada programa se hará por separado.
 
 Desde este repositorio:
 
@@ -26,7 +25,7 @@ python3 scripts/sync-brand.py --check
 
 El segundo comando no escribe. Se requieren los repositorios hermanos en sus rutas
 locales actuales. Los archivos de compatibilidad se mantienen en Clonalyzer, no en
-las copias. YSI original queda excluido para conservar su identidad ya aprobada.
+las copias. YSI conserva su animación específica al sincronizar las barras compartidas.
 
 Validación: 25 páginas HTML a 1440, 900 y 390 px, sin desbordamiento horizontal ni
 excepciones JavaScript; apertura y cierre de diálogos; pruebas del generador;
@@ -49,3 +48,28 @@ HOSTCELL_CHROMIUM=/usr/bin/google-chrome node scripts/render-approved-logos.cjs
 El renderizador requiere Playwright. Los iconos normales y de Apple llevan fondo
 blanco. Los maskable usan el 72 % del lienzo y mantienen toda la tinta dentro del
 círculo seguro de radio 40 %. Las cuatro PWA tienen caché versionada para estos recursos.
+
+## Barras fijas y texto
+
+La cabecera y el pie se mantienen visibles. `shell.css` define el diseño común y
+`hostcell.js` mide ambas barras con `ResizeObserver` para reservar espacio sin tapar
+el contenido. La animación original de Clonalyzer está activa. YSI conserva su rack.
+Los demás programas mantienen pendiente su animación.
+
+Los selectores existentes de CellSplit, PulseGrowth, MolarPrep, DiluteIt y Kinetic
+Drive están en `footer_extra`. Conservan los identificadores y las traducciones
+originales. No se impone un idioma único.
+
+El texto de interfaz usa instrucciones breves, verbos directos y términos concretos.
+Se evitan el punto y coma, el guion largo y las explicaciones repetidas. Las ecuaciones
+y los criterios científicos siguen disponibles en los apartados de métodos.
+
+La comprobación de navegador está en `scripts/verify-suite-shell.cjs`. Con los
+repositorios servidos desde su carpeta padre en el puerto 8765:
+
+```sh
+HOSTCELL_CHROMIUM=/usr/bin/google-chrome node scripts/verify-suite-shell.cjs
+```
+
+Comprueba cinco tamaños de ventana, barras fijas al desplazar, espacio para el
+contenido, controles del pie, idiomas, pausa de animación y cuatro PWA sin conexión.

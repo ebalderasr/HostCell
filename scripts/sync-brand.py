@@ -17,7 +17,7 @@ def run(check):
     pending = []
     projects = ['CellSplit', 'PulseGrowth', 'MolarPrep', 'DiluteIt', 'flowjo-sweetspot-web',
                 'Kinetic-Drive', 'Microbial-Kinetics-Lab', 'Empower-Cleaner',
-                'Clonalyzer-2', 'BioReact-Lite', 'HostCell/ysi-processor']
+                'Clonalyzer-2', 'BioReact-Lite', 'ysi-processor', 'HostCell/ysi-processor']
     configs = [(PORTAL, c) for c in json.loads((PORTAL / 'hostcell-pages.json').read_text())]
     configs += [(BASE / p, json.loads((BASE / p / 'hostcell.json').read_text())) for p in projects]
     for project, config in configs:
@@ -40,15 +40,6 @@ def run(check):
                 pending.append(str(dest))
             else:
                 dest.parent.mkdir(parents=True, exist_ok=True)
-                dest.write_bytes(source.read_bytes())
-    # Streamlit renders local HTML, so only its kit copies are synchronized here.
-    for name in (*kit.KIT, 'compat.css', 'compat.js'):
-        source = SOURCE / 'assets/brand' / name
-        dest = BASE / 'BioReact-Lite/assets/brand' / name
-        if dest.read_bytes() != source.read_bytes():
-            if check:
-                pending.append(str(dest))
-            else:
                 dest.write_bytes(source.read_bytes())
     for path in pending:
         print('Out of sync:', path)
