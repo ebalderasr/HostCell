@@ -3,63 +3,63 @@
     "slug": "cellsplit",
     "name": "CellSplit",
     "concept": "Dos células hijas; geometría hexagonal tomada de CellBlock.",
-    "status": "draft",
+    "status": "approved",
     "svg": "cellsplit-mark.svg"
   },
   {
     "slug": "pulsegrowth",
     "name": "PulseGrowth",
     "concept": "Una P abierta y una curva de crecimiento entre dos muestras.",
-    "status": "draft",
+    "status": "approved",
     "svg": "pulsegrowth-mark.svg"
   },
   {
     "slug": "molarprep",
     "name": "MolarPrep",
     "concept": "Una M abierta que contiene un matraz con nivel de líquido.",
-    "status": "draft",
+    "status": "approved",
     "svg": "molarprep-mark.svg"
   },
   {
     "slug": "diluteit",
     "name": "DiluteIt",
     "concept": "Una D abierta y tres niveles decrecientes de concentración.",
-    "status": "draft",
+    "status": "approved",
     "svg": "diluteit-mark.svg"
   },
   {
     "slug": "flowjo-sweetspot",
     "name": "FlowJo SweetSpot",
     "concept": "Una F abierta junto a un pico que representa la selección de señal.",
-    "status": "draft",
+    "status": "approved",
     "svg": "flowjo-sweetspot-mark.svg"
   },
   {
     "slug": "kinetic-drive",
     "name": "Kinetic Drive",
     "concept": "Una K abierta y una pendiente ascendente para las tasas cinéticas.",
-    "status": "draft",
+    "status": "approved",
     "svg": "kinetic-drive-mark.svg"
   },
   {
     "slug": "microbial-kinetics",
     "name": "Microbial Kinetics Lab",
     "concept": "Una célula hexagonal abierta con una curva de saturación para el crecimiento microbiano.",
-    "status": "draft",
+    "status": "approved",
     "svg": "microbial-kinetics-mark.svg"
   },
   {
     "slug": "bioreact-lite",
     "name": "BioReact Lite",
     "concept": "Una B abierta y una trayectoria que alcanza el estado estacionario.",
-    "status": "draft",
+    "status": "approved",
     "svg": "bioreact-lite-mark.svg"
   },
   {
     "slug": "empowerquant",
     "name": "EmpowerQuant",
     "concept": "Una E abierta con un pico cromatográfico.",
-    "status": "draft",
+    "status": "approved",
     "svg": "empowerquant-mark.svg"
   },
   {

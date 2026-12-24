@@ -1,0 +1,77 @@
+[
+  {
+    "slug": "cellsplit",
+    "folder": "CellSplit",
+    "name": "CellSplit",
+    "svg": "cellsplit-mark.svg",
+    "status": "approved"
+  },
+  {
+    "slug": "pulsegrowth",
+    "folder": "PulseGrowth",
+    "name": "PulseGrowth",
+    "svg": "pulsegrowth-mark.svg",
+    "status": "approved"
+  },
+  {
+    "slug": "molarprep",
+    "folder": "MolarPrep",
+    "name": "MolarPrep",
+    "svg": "molarprep-mark.svg",
+    "status": "approved"
+  },
+  {
+    "slug": "diluteit",
+    "folder": "DiluteIt",
+    "name": "DiluteIt",
+    "svg": "diluteit-mark.svg",
+    "status": "approved"
+  },
+  {
+    "slug": "flowjo-sweetspot",
+    "folder": "flowjo-sweetspot-web",
+    "name": "FlowJo SweetSpot Web",
+    "svg": "flowjo-sweetspot-mark.svg",
+    "status": "approved"
+  },
+  {
+    "slug": "kinetic-drive",
+    "folder": "Kinetic-Drive",
+    "name": "Kinetic Drive",
+    "svg": "kinetic-drive-mark.svg",
+    "status": "approved"
+  },
+  {
+    "slug": "microbial-kinetics",
+    "folder": "Microbial-Kinetics-Lab",
+    "name": "Microbial Kinetics Lab",
+    "svg": "microbial-kinetics-mark.svg",
+    "status": "approved"
+  },
+  {
+    "slug": "bioreact-lite",
+    "folder": "BioReact-Lite",
+    "name": "BioReact Lite",
+    "svg": "bioreact-lite-mark.svg",
+    "status": "approved"
+  },
+  {
+    "slug": "empowerquant",
+    "folder": "Empower-Cleaner",
+    "name": "EmpowerQuant",
+    "svg": "empowerquant-mark.svg",
+    "status": "approved"
+  },
+  {
+    "slug": "ysi",
+    "folder": null,
+    "name": "YSI Processor",
+    "svg": "ysi-mark.svg"
+  },
+  {
+    "slug": "clonalyzer",
+    "folder": null,
+    "name": "Clonalyzer 2",
+    "svg": "clonalyzer-mark.svg"
+  }
+]

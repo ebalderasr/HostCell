@@ -3,7 +3,8 @@
 La fuente es `../Clonalyzer-2/assets/brand` y su generador `scripts/hostcell_sync.py`.
 El portal, sus once fichas, la copia integrada de YSI y las aplicaciones hermanas
 usan cabecera clara, azul #1a73e8, superficies blancas, tipografía del sistema y
-firma oscura con textura. Los iconos existentes se conservan; no se han diseñado logos nuevos.
+firma oscura con textura. Los nueve logos nuevos fueron aprobados e instalados. Los símbolos de YSI,
+CellBlock y Clonalyzer se conservan.
 
 `compat.css` adapta los tokens de las pantallas anteriores y conserva sus controles,
 identificadores y cálculos. Las PWA incluyen los recursos nuevos en una caché versionada.
@@ -30,3 +31,21 @@ las copias. YSI original queda excluido para conservar su identidad ya aprobada.
 Validación: 25 páginas HTML a 1440, 900 y 390 px, sin desbordamiento horizontal ni
 excepciones JavaScript; apertura y cierre de diálogos; pruebas del generador;
 verificación de las calculadoras MolarPrep y DiluteIt y uso offline de las cuatro PWA. Los JavaScript de cálculo no cambian.
+
+## Logos aprobados
+
+Los maestros SVG de producción están en `assets/brand/logos`. Cada app tiene una
+copia del suyo en `assets/brand` y su `hostcell.json` apunta al SVG. El catálogo
+y las once fichas muestran los mismos símbolos, incluidos los originales de YSI y Clonalyzer.
+
+Para volver a instalar las formas aprobadas y generar sus PNG:
+
+```sh
+python3 scripts/apply-approved-logos.py
+python3 scripts/sync-brand.py
+HOSTCELL_CHROMIUM=/usr/bin/google-chrome node scripts/render-approved-logos.cjs
+```
+
+El renderizador requiere Playwright. Los iconos normales y de Apple llevan fondo
+blanco. Los maskable usan el 72 % del lienzo y mantienen toda la tinta dentro del
+círculo seguro de radio 40 %. Las cuatro PWA tienen caché versionada para estos recursos.

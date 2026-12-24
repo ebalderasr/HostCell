@@ -1,4 +1,4 @@
-# HostCell · Logos, propuesta 1
+# HostCell · Logos, versión 1 aprobada
 
 Nueve símbolos nuevos y Clonalyzer como control de consistencia. Los originales de
 YSI Processor y CellBlock se incluyen como referencias y no se modifican.
@@ -11,14 +11,14 @@ selección de señal, pendiente, saturación, estado estacionario o cromatograf�
 - Jerarquía: trazo principal de 9 y motivo de 5.5, extremos redondeados.
 - Exportaciones: PNG transparentes a 16, 32, 180, 192 y 512 px.
 - Revisión: `logos.html`, fondo claro/oscuro, monocromo y cabecera a 32 px.
-- Estado: propuestas; no sustituyen todavía favicons, iconos PWA ni logos instalados.
+- Estado: aprobados e instalados en cabeceras, favicons, iconos PWA y portal.
 
 Kinetic Drive usa una pendiente ascendente; Microbial Kinetics usa una célula
 hexagonal con saturación, para distinguir ambas apps también en tamaños pequeños.
 
-La guía `Clonalyzer-2/DESIGN.md`, sección 8, pide aprobar la forma antes de publicarla
-como identidad de las aplicaciones. Esta galería publica las propuestas para esa revisión.
-Los iconos PWA maskable y sus márgenes se prepararán al elegir las formas definitivas.
+Las formas fueron aprobadas por el autor. Los maestros de producción se encuentran en
+`assets/brand/logos` y en cada repositorio. Las versiones maskable de producción usan
+el 72 % del lienzo y fondo blanco para mantener el símbolo dentro del círculo seguro.
 
 ## Regeneración
 
